@@ -1,8 +1,7 @@
 To add Citadel to your development workspace, add the following to your build.gradle:
 
 `
-
-
+`
 repositories{     
      maven {     
           name = "CurseForge"
@@ -10,7 +9,7 @@ repositories{
      }
 } 
 
-    
+`    
 `
 
 above
