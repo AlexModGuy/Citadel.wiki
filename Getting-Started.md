@@ -11,13 +11,18 @@ repositories{
 
 above
 
+```java
 apply plugin: 'net.minecraftforge.gradle'
+```
 
 Below, add 
-`compile 'citadel:citadel:VERSION_NUMBER:deobf'`
+```java
+compile 'citadel:citadel:VERSION_NUMBER:deobf'
+```
+
 (where VERSION_NUMBER is a version of citadel, ex. 1.0.0) inside the `dependencies` block. Your build.gradle should look similar to the following...
 
-`
+```java
 ...
 
 buildscript {
@@ -54,4 +59,4 @@ dependencies {
 
 ...
 
-`
+```
