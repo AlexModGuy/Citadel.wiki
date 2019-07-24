@@ -1,16 +1,13 @@
 To add Citadel to your development workspace, add the following to your build.gradle:
 
-`repositories{
-
+`
+repositories{
 	maven {
-
-             name = "CurseForge"
-
+            name = "CurseForge"
             url = "https://minecraft.curseforge.com/api/maven/"
-
     }
-
-}`
+}
+`
 
 above
 
