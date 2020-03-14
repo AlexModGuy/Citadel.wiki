@@ -52,7 +52,7 @@ dependencies {
 
     minecraft 'net.minecraftforge:forge:MC_VERSION-FORGE_VERSION'
 
-    compile 'citadel:citadel:1.0.0:deobf'
+    compile 'citadel:citadel:1.1.0-1.15.2:deobf'
 
 }
 
